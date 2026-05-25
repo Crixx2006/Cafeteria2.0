@@ -1,0 +1,615 @@
+/* 
+    Rediseño Premium y Artesanal 
+    Estilos personalizados que sobrescriben a main.css 
+*/
+
+/* Fondo general y colores de texto base */
+body {
+    background-color: #FAF6F0; /* Crema suave */
+    color: #4A3B32; /* Marrón grisáceo oscuro para mejor lectura */
+}
+
+/* Tipografía elegante para los títulos */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+    color: #3E2723; /* Marrón café intenso */
+}
+
+h1 strong, h2 strong, h3 strong {
+    color: #5D4037;
+}
+
+/* Enlaces con color caramelo */
+a {
+    color: #8b5a2b; /* Caramelo oscuro */
+    border-bottom-color: rgba(139, 90, 43, 0.5);
+    transition: all 0.3s ease;
+}
+
+a:hover {
+    color: #5D4037 !important;
+    border-bottom-color: transparent;
+}
+
+/* Panel Izquierdo (Header) - Toque Artesanal Oscuro */
+#header {
+    background-color: #2b1e16; /* Marrón muy oscuro (grano tostado) */
+    color: #D7CCC8;
+    box-shadow: 2px 0 15px rgba(0,0,0,0.2);
+}
+
+#header h1 {
+    color: #EFEBE9;
+    font-weight: 400;
+}
+
+#header h1 strong {
+    color: #D7CCC8;
+}
+
+/* Botones principales */
+.button {
+    background-color: #8b5a2b;
+    border: none;
+    color: #fff !important;
+    font-family: 'Playfair Display', serif;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.button:hover {
+    background-color: #5D4037;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Efectos "WOW Factor" en los productos (Animaciones) */
+.work-item {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 8px;
+    padding-bottom: 1em;
+    background-color: #fff;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    margin-bottom: 2em; /* Espaciado extra */
+    overflow: hidden;
+}
+
+.work-item h3 {
+    margin-top: 1em;
+    padding: 0 1em;
+    font-weight: 600;
+}
+
+.work-item p {
+    padding: 0 1.5em;
+    font-size: 0.9em;
+}
+
+/* Tarjeta de Producto - GLOW UP Premium */
+.work-item {
+    transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+    background: #ffffff; /* Modo Claro */
+    border: 1px solid rgba(139, 90, 43, 0.15);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(139, 90, 43, 0.05);
+}
+
+/* Modo Oscuro para la tarjeta */
+body.dark-mode .work-item {
+    background: #231812; /* Fondo café oscuro para la tarjeta */
+    border-color: rgba(176, 125, 98, 0.15);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+}
+
+.work-item .image.thumb {
+    border-radius: 12px 12px 0 0; /* Coincide con la tarjeta */
+    overflow: hidden;
+    display: block;
+    margin: 0;
+}
+
+/* Escondemos el ::after viejo y lo desactivamos */
+.work-item .image.thumb::after {
+    display: none !important;
+}
+
+.work-item .image.thumb img {
+    transition: transform 0.6s cubic-bezier(0.25, 0.8, 0.25, 1), filter 0.6s ease;
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    filter: brightness(0.95) contrast(1.05) saturate(0.95);
+}
+
+body.dark-mode .work-item .image.thumb img {
+    filter: brightness(0.8) contrast(1.1) saturate(0.9);
+}
+
+/* Espaciado del texto en la tarjeta */
+.work-item h3 {
+    padding: 25px 25px 10px 25px;
+    margin: 0;
+    font-size: 1.4em;
+    transition: color 0.3s ease;
+}
+.work-item p {
+    padding: 0 25px 30px 25px;
+    margin: 0;
+    font-size: 0.95em;
+    line-height: 1.6;
+}
+
+/* Colores de texto en modo oscuro */
+body.dark-mode .work-item h3 {
+    color: #FAF6F0;
+}
+body.dark-mode .work-item p {
+    color: rgba(250, 246, 240, 0.8);
+}
+
+/* Hover State - Glow up espectacular */
+.work-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(139, 90, 43, 0.15); 
+    border-color: rgba(139, 90, 43, 0.3);
+}
+
+body.dark-mode .work-item:hover {
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.8);
+    border-color: rgba(176, 125, 98, 0.4);
+}
+
+.work-item:hover .image.thumb img {
+    transform: scale(1.08); /* Efecto zoom más pronunciado */
+    filter: brightness(1.1) contrast(1.1) saturate(1.2); /* A todo color e iluminado */
+}
+
+.work-item:hover h3 {
+    color: #b07d62; /* El título se pinta de caramelo al hacer hover */
+}
+
+/* Ajuste sutil del Footer */
+#footer .copyright {
+    color: #8D6E63;
+}
+#footer .icons a {
+    color: #8b5a2b;
+}
+#footer .icons a:hover {
+    color: #5D4037;
+}
+
+/* --- NUEVOS ESTILOS: Logo y Hero Section --- */
+
+/* Mini logo superior derecho en main (Flotante) */
+.top-logo-main {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1000;
+}
+.top-logo-main .mini-logo {
+    width: 60px; /* Tamaño pequeño */
+    height: auto;
+    border-radius: 50%;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+.top-logo-main .mini-logo:hover {
+    transform: rotate(10deg) scale(1.1);
+}
+
+/* Sección Hero (Llamativa) */
+.hero-section {
+    background: linear-gradient(135deg, #ffffff 0%, #FAF6F0 100%);
+    padding: 3em !important;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    border-top: 4px solid #8b5a2b; /* Línea decorativa artesanal */
+    margin-bottom: 3em;
+    animation: fadeInSlideUp 0.8s ease-out forwards;
+}
+
+.hero-title {
+    font-size: 2.5em !important;
+    color: #3E2723;
+    margin-bottom: 0.5em;
+    position: relative;
+    display: inline-block;
+}
+
+/* Subrayado artesanal al título */
+.hero-title::after {
+    content: '';
+    display: block;
+    width: 50%;
+    height: 3px;
+    background-color: #8b5a2b;
+    margin-top: 10px;
+    border-radius: 2px;
+}
+
+/* Animación de entrada */
+@keyframes fadeInSlideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* --- FUNCIONES INTERACTIVAS (Loader, Dark Mode, Partículas) --- */
+
+
+
+
+/* Botón Dark Mode */
+.theme-toggle {
+    background: transparent;
+    border: none;
+    font-size: 1.5em;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: transform 0.3s;
+    outline: none;
+}
+.theme-toggle:hover {
+    transform: scale(1.2) rotate(15deg);
+}
+
+/* Humo en el Título */
+.hero-title {
+    position: relative;
+}
+.hero-title::before {
+    content: '';
+    position: absolute;
+    top: -20px;
+    left: 50%;
+    width: 10px;
+    height: 30px;
+    background: rgba(139, 90, 43, 0.2);
+    filter: blur(8px);
+    opacity: 0;
+    animation: smokeEffect 4s infinite ease-out;
+}
+@keyframes smokeEffect {
+    0% { transform: translate(-50%, 0) scale(1); opacity: 0; }
+    50% { opacity: 0.6; }
+    100% { transform: translate(-50%, -40px) scale(3); opacity: 0; }
+}
+
+/* Partículas al hacer clic (Coffee Beans) */
+.coffee-bean-particle {
+    position: fixed;
+    width: 10px;
+    height: 14px;
+    background-color: #5D4037;
+    border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+    pointer-events: none;
+    z-index: 10000;
+    animation: fallAndFade 0.8s forwards cubic-bezier(0.25, 1, 0.5, 1);
+}
+@keyframes fallAndFade {
+    0% { transform: scale(0.5) translateY(0); opacity: 1; }
+    100% { transform: scale(1.5) translateY(100px) rotate(180deg); opacity: 0; }
+}
+
+/* --- DARK MODE --- */
+body.dark-mode {
+    background-color: #120c08; /* Casi negro */
+    color: #e0d0c1;
+}
+body.dark-mode h1, body.dark-mode h2, body.dark-mode h3, 
+body.dark-mode h4, body.dark-mode h5, body.dark-mode h6 {
+    color: #f5deb3; /* Trigo/Dorado suave */
+}
+body.dark-mode .hero-section {
+    background: linear-gradient(135deg, #2b1e16 0%, #1a110a 100%);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    border-top: 4px solid #b07d62;
+}
+body.dark-mode .hero-title {
+    color: #f5deb3;
+}
+body.dark-mode .work-item {
+    background-color: #1a110a;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+body.dark-mode .work-item:hover {
+    box-shadow: 0 8px 20px rgba(176, 125, 98, 0.2);
+}
+body.dark-mode strong {
+    color: #e0d0c1;
+}
+
+/* --- ESTILOS DE GALERÍA POPTROX (LIGHTBOX) --- */
+.poptrox-overlay {
+    background-color: rgba(26, 17, 10, 0.85) !important; /* Marrón casi negro */
+    backdrop-filter: blur(8px) !important;
+    -webkit-backdrop-filter: blur(8px) !important;
+}
+.poptrox-popup {
+    background: transparent !important;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.8) !important;
+    border-radius: 12px !important;
+    overflow: hidden !important;
+}
+.poptrox-popup .caption {
+    font-family: 'Playfair Display', serif !important;
+    font-size: 1.5em !important;
+    color: #FAF6F0 !important;
+    background: linear-gradient(to top, rgba(26,17,10,0.9) 0%, rgba(26,17,10,0) 100%) !important;
+    padding: 2em 1em 1em 1em !important;
+    bottom: 0 !important;
+    text-align: center !important;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.5) !important;
+}
+
+/* --- OPCION 4: AVATAR ANIMADO --- */
+#header .image.avatar {
+    position: relative;
+    box-shadow: 0 0 15px rgba(139, 90, 43, 0.4);
+    animation: avatarPulse 3s infinite alternate;
+    transition: transform 0.4s ease;
+}
+#header .image.avatar:hover {
+    transform: scale(1.1) rotate(5deg);
+    box-shadow: 0 0 25px rgba(139, 90, 43, 0.8);
+}
+@keyframes avatarPulse {
+    0% { box-shadow: 0 0 10px rgba(139, 90, 43, 0.3); }
+    100% { box-shadow: 0 0 25px rgba(139, 90, 43, 0.7); }
+}
+
+/* --- OPCION 3: BOTÓN PREMIUM --- */
+.btn-premium {
+    background: linear-gradient(45deg, #8b5a2b, #b07d62) !important;
+    color: #FAF6F0 !important;
+    border: none !important;
+    position: relative;
+    overflow: hidden;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2em;
+    padding: 0.8em 2em !important;
+    box-shadow: 0 5px 15px rgba(139, 90, 43, 0.4);
+    transition: transform 0.3s ease, box-shadow 0.3s ease !important;
+}
+.btn-premium::after {
+    content: '';
+    position: absolute;
+    top: -50%; left: -50%;
+    width: 200%; height: 200%;
+    background: rgba(255,255,255,0.2);
+    transform: rotate(45deg) translateY(-100%);
+    animation: buttonShine 4s infinite;
+}
+.btn-premium:hover {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 8px 25px rgba(139, 90, 43, 0.6);
+}
+@keyframes buttonShine {
+    0% { transform: rotate(45deg) translateY(-100%); }
+    20% { transform: rotate(45deg) translateY(100%); }
+    100% { transform: rotate(45deg) translateY(100%); }
+}
+
+/* --- OPCION 2: TEXTO EXPANDIBLE --- */
+.intro-text-container {
+    position: relative;
+    max-height: 120px;
+    overflow: hidden;
+    transition: max-height 0.8s cubic-bezier(0.25, 1, 0.5, 1);
+}
+.intro-text-container.expanded {
+    max-height: 1500px;
+}
+.intro-text-fade {
+    position: absolute;
+    bottom: 0; left: 0; width: 100%; height: 60px;
+    background: linear-gradient(transparent, #FAF6F0);
+    transition: opacity 0.5s ease;
+}
+body.dark-mode .intro-text-fade {
+    background: linear-gradient(transparent, #2b1e16);
+}
+.intro-text-container.expanded .intro-text-fade {
+    opacity: 0;
+    pointer-events: none;
+}
+.read-more-btn {
+    background: none;
+    border: none;
+    color: #8b5a2b;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 10px 0;
+    font-size: 1.1em;
+    font-family: 'Playfair Display', serif;
+    display: inline-block;
+    transition: color 0.3s ease;
+}
+.read-more-btn:hover {
+    color: #b07d62;
+    text-decoration: underline;
+}
+
+/* --- OPCION 1: ANIMACIONES DE SCROLL --- */
+.fade-in-up {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: opacity 0.8s cubic-bezier(0.25, 0.8, 0.25, 1), transform 0.8s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+.fade-in-up.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* --- OPCION 5: SIDEBAR GLOW UP --- */
+/* Cambios de fondo para el Glassmorphism */
+body {
+    background-image: url('../images/caratulainterfaz.jpg'); /* Imagen de fondo para probar el blur */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+body::after {
+    content: '';
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(15, 10, 5, 0.88); /* Capa muy oscura general */
+    z-index: -1;
+}
+
+/* Fondo para el contenido principal (#main) para asegurar la lectura */
+#main {
+    background-color: rgba(250, 246, 240, 0.95); /* Modo claro: Fondo crema claro para contrastar texto oscuro */
+    min-height: 100vh;
+    transition: background-color 0.4s ease;
+}
+
+body.dark-mode #main {
+    background-color: transparent; /* Modo oscuro: Deja ver el fondo glassmorphism global */
+}
+
+#header {
+    background: rgba(26, 17, 10, 0.35) !important; /* Vidrio oscuro */
+    backdrop-filter: blur(15px) !important;
+    -webkit-backdrop-filter: blur(15px) !important;
+    border-right: 1px solid rgba(255, 255, 255, 0.05) !important;
+    overflow: hidden; /* Para que el humo no se salga */
+}
+#header::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background-image: radial-gradient(rgba(176,125,98,0.1) 1px, transparent 1px);
+    background-size: 25px 25px;
+    pointer-events: none;
+    z-index: 0;
+}
+#header .inner {
+    position: relative;
+    z-index: 5;
+}
+
+#header .image.avatar {
+    border-radius: 50%;
+    border: 3px solid rgba(139, 90, 43, 0.8);
+    padding: 4px;
+    background: transparent;
+    display: inline-block;
+}
+#header .image.avatar img {
+    border-radius: 50%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+#header h1 strong {
+    color: #b07d62; /* Destaca la palabra Cafetería */
+    font-size: 1.1em;
+}
+
+/* --- INDICADOR "ABIERTO AHORA" --- */
+.open-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 15px;
+    padding: 5px 12px;
+    background: rgba(0,0,0,0.3);
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.05);
+    font-size: 0.8em;
+    letter-spacing: 1px;
+    color: #FAF6F0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.open-dot {
+    width: 8px;
+    height: 8px;
+    background-color: #4CAF50;
+    border-radius: 50%;
+    box-shadow: 0 0 10px #4CAF50;
+    animation: pulseDot 2s infinite;
+}
+@keyframes pulseDot {
+    0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(76, 175, 80, 0.7); }
+    70% { transform: scale(1); box-shadow: 0 0 0 6px rgba(76, 175, 80, 0); }
+    100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(76, 175, 80, 0); }
+}
+
+/* --- NAVEGACIÓN MINIMALISTA --- */
+#nav-sidebar {
+    margin-top: 35px;
+}
+#nav-sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+#nav-sidebar ul li {
+    margin: 18px 0;
+    padding: 0;
+}
+#nav-sidebar ul li a {
+    color: rgba(250, 246, 240, 0.7);
+    text-decoration: none;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.15em;
+    position: relative;
+    padding-bottom: 5px;
+    transition: color 0.3s ease;
+}
+#nav-sidebar ul li a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: #b07d62;
+    transition: width 0.3s ease;
+}
+#nav-sidebar ul li a:hover {
+    color: #FAF6F0;
+}
+#nav-sidebar ul li a:hover::after {
+    width: 100%;
+}
+
+/* --- VAPOR ANIMADO (PARTÍCULAS) --- */
+.sidebar-steam {
+    position: absolute;
+    bottom: -50px;
+    width: 60px;
+    height: 60px;
+    background: rgba(255, 255, 255, 0.04);
+    border-radius: 50%;
+    filter: blur(15px);
+    animation: floatSteam 10s infinite linear;
+    pointer-events: none;
+    z-index: 1;
+}
+.sidebar-steam.st-1 { left: 15%; animation-duration: 14s; animation-delay: 0s; }
+.sidebar-steam.st-2 { left: 45%; animation-duration: 18s; animation-delay: 5s; width: 90px; height: 90px;}
+.sidebar-steam.st-3 { left: 75%; animation-duration: 12s; animation-delay: 2s; }
+
+@keyframes floatSteam {
+    0% { transform: translateY(0) scale(1) rotate(0deg); opacity: 0; }
+    20% { opacity: 0.8; }
+    80% { opacity: 0.5; }
+    100% { transform: translateY(-900px) scale(2.5) rotate(45deg); opacity: 0; }
+}
+
+#footer .icons li a {
+    transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1), color 0.3s ease;
+}
+#footer .icons li a:hover {
+    transform: translateY(-5px) scale(1.2);
+    color: #b07d62 !important;
+}
